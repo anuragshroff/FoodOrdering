@@ -97,6 +97,7 @@ const CartProvider = ({ children }: PropsWithChildren) => {
       product_id: cartItem.product_id,
       quantity: cartItem.quantity,
       size: cartItem.size,
+      product: cartItem.product,
     }));
 
     insertOrderItems(orderItems, {
